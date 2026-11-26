@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "127403676263",
+    "firebase_url": "https://thanhhouseacademy-d4f12-default-rtdb.firebaseio.com",
+    "project_id": "thanhhouseacademy-d4f12",
+    "storage_bucket": "thanhhouseacademy-d4f12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127403676263:android:6535b72f936810bd61bac2",
+        "android_client_info": {
+          "package_name": "vn.thanhhouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzvfOH-LlpwMIlmSRw_OjWpOe8VzFzZ2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
